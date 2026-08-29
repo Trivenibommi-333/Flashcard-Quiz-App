@@ -61,4 +61,4 @@ The application follows the MVVM architecture:
 UI → ViewModel → Repository → Room Database
 ---
 
-**Developed as an Android project using modern Kotlin development practices.**
+Developed as an Android project using modern Kotlin development practices as part of the **CodeAlpha Internship – Task: Flashcard Quiz App**. 🚀
