@@ -1,0 +1,1282 @@
+[
+  {
+    "id": 1,
+    "category": "Animals",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "What sound does a cat usually make?",
+    "answer": "Meow",
+    "options": [
+      "Bark",
+      "Meow",
+      "Moo",
+      "Roar"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Cats commonly make a meowing sound.",
+    "source": "default"
+  },
+  {
+    "id": 2,
+    "category": "Colors",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which color is made by mixing red and yellow?",
+    "answer": "Orange",
+    "options": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Blue"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Red mixed with yellow makes orange.",
+    "source": "default"
+  },
+  {
+    "id": 3,
+    "category": "Shapes",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "How many sides does a triangle have?",
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A triangle has three sides.",
+    "source": "default"
+  },
+  {
+    "id": 4,
+    "category": "Fruits",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which fruit is usually yellow and curved?",
+    "answer": "Banana",
+    "options": [
+      "Apple",
+      "Banana",
+      "Grape",
+      "Orange"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A banana is commonly yellow and curved.",
+    "source": "default"
+  },
+  {
+    "id": 5,
+    "category": "Numbers",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "What number comes after 4?",
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The number after 4 is 5.",
+    "source": "default"
+  },
+  {
+    "id": 6,
+    "category": "Alphabet",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which letter comes first in the alphabet?",
+    "answer": "A",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A is the first letter of the English alphabet.",
+    "source": "default"
+  },
+  {
+    "id": 7,
+    "category": "Animals",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which animal says moo?",
+    "answer": "Cow",
+    "options": [
+      "Dog",
+      "Cow",
+      "Cat",
+      "Lion"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Cows are known for making a moo sound.",
+    "source": "default"
+  },
+  {
+    "id": 8,
+    "category": "Colors",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "What color is grass usually?",
+    "answer": "Green",
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Pink"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Healthy grass is usually green.",
+    "source": "default"
+  },
+  {
+    "id": 9,
+    "category": "Shapes",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which shape is round?",
+    "answer": "Circle",
+    "options": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Rectangle"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A circle is round.",
+    "source": "default"
+  },
+  {
+    "id": 10,
+    "category": "Numbers",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "How many fingers are on one hand?",
+    "answer": "5",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A typical human hand has five fingers.",
+    "source": "default"
+  },
+  {
+    "id": 11,
+    "category": "Fruits",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which fruit is often red and has small seeds on its outside?",
+    "answer": "Strawberry",
+    "options": [
+      "Strawberry",
+      "Banana",
+      "Pear",
+      "Melon"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Strawberries commonly have visible seeds on their surface.",
+    "source": "default"
+  },
+  {
+    "id": 12,
+    "category": "Animals",
+    "ageGroup": "Toddler",
+    "questionType": "multiple_choice",
+    "question": "Which animal is known as man's best friend?",
+    "answer": "Dog",
+    "options": [
+      "Cat",
+      "Dog",
+      "Cow",
+      "Horse"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Dogs are commonly called man's best friend.",
+    "source": "default"
+  },
+  {
+    "id": 13,
+    "category": "Science",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "options": [
+      "Earth",
+      "Mars",
+      "Venus",
+      "Jupiter"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Mars appears reddish because of iron minerals on its surface.",
+    "source": "default"
+  },
+  {
+    "id": 14,
+    "category": "Science",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What gas do humans need to breathe?",
+    "answer": "Oxygen",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Helium",
+      "Hydrogen"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Humans need oxygen for respiration.",
+    "source": "default"
+  },
+  {
+    "id": 15,
+    "category": "Mathematics",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What is 8 × 7?",
+    "answer": "56",
+    "options": [
+      "48",
+      "54",
+      "56",
+      "64"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "8 multiplied by 7 equals 56.",
+    "source": "default"
+  },
+  {
+    "id": 16,
+    "category": "Mathematics",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What is the square root of 81?",
+    "answer": "9",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "9 × 9 equals 81.",
+    "source": "default"
+  },
+  {
+    "id": 17,
+    "category": "English",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What is the opposite of 'ancient'?",
+    "answer": "Modern",
+    "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Past"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Modern means relating to the present or recent times.",
+    "source": "default"
+  },
+  {
+    "id": 18,
+    "category": "Geography",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What is the largest ocean on Earth?",
+    "answer": "Pacific Ocean",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The Pacific Ocean is the largest ocean.",
+    "source": "default"
+  },
+  {
+    "id": 19,
+    "category": "History",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "Who was the first President of India?",
+    "answer": "Rajendra Prasad",
+    "options": [
+      "Jawaharlal Nehru",
+      "Rajendra Prasad",
+      "Sardar Patel",
+      "A. P. J. Abdul Kalam"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "Dr. Rajendra Prasad was India's first President.",
+    "source": "default"
+  },
+  {
+    "id": 20,
+    "category": "Science",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "Which organ pumps blood around the human body?",
+    "answer": "Heart",
+    "options": [
+      "Lungs",
+      "Brain",
+      "Heart",
+      "Kidney"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The heart pumps blood through the circulatory system.",
+    "source": "default"
+  },
+  {
+    "id": 21,
+    "category": "Mathematics",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "What is 144 ÷ 12?",
+    "answer": "12",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "144 divided by 12 equals 12.",
+    "source": "default"
+  },
+  {
+    "id": 22,
+    "category": "Geography",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "Which continent is India located in?",
+    "answer": "Asia",
+    "options": [
+      "Europe",
+      "Asia",
+      "Africa",
+      "Australia"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "India is a country in South Asia.",
+    "source": "default"
+  },
+  {
+    "id": 23,
+    "category": "Science",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "At what temperature does water freeze in Celsius?",
+    "answer": "0°C",
+    "options": [
+      "0°C",
+      "10°C",
+      "50°C",
+      "100°C"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Pure water freezes at 0°C under standard conditions.",
+    "source": "default"
+  },
+  {
+    "id": 24,
+    "category": "General Knowledge",
+    "ageGroup": "School Aged",
+    "questionType": "multiple_choice",
+    "question": "How many days are there in a leap year?",
+    "answer": "366",
+    "options": [
+      "365",
+      "366",
+      "364",
+      "360"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A leap year has 366 days.",
+    "source": "default"
+  },
+  {
+    "id": 25,
+    "category": "Computer Science",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "What does CPU stand for?",
+    "answer": "Central Processing Unit",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing User"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "CPU stands for Central Processing Unit.",
+    "source": "default"
+  },
+  {
+    "id": 26,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which keyword is used to define a function in Python?",
+    "answer": "def",
+    "options": [
+      "func",
+      "define",
+      "def",
+      "function"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Python uses the def keyword to define functions.",
+    "source": "default"
+  },
+  {
+    "id": 27,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which data structure follows LIFO?",
+    "answer": "Stack",
+    "options": [
+      "Queue",
+      "Stack",
+      "Array",
+      "Graph"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A stack follows Last In, First Out.",
+    "source": "default"
+  },
+  {
+    "id": 28,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which data structure follows FIFO?",
+    "answer": "Queue",
+    "options": [
+      "Stack",
+      "Tree",
+      "Queue",
+      "Heap"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A queue follows First In, First Out.",
+    "source": "default"
+  },
+  {
+    "id": 29,
+    "category": "Computer Science",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "What does SQL stand for?",
+    "answer": "Structured Query Language",
+    "options": [
+      "Structured Query Language",
+      "Simple Query Logic",
+      "System Query Language",
+      "Sequential Question Language"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "SQL stands for Structured Query Language.",
+    "source": "default"
+  },
+  {
+    "id": 30,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which symbol is commonly used for comments in Python?",
+    "answer": "#",
+    "options": [
+      "//",
+      "#",
+      "<!-- -->",
+      "/* */"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A hash symbol starts a single-line comment in Python.",
+    "source": "default"
+  },
+  {
+    "id": 31,
+    "category": "Computer Science",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which algorithm finds the shortest path in a graph with non-negative edge weights?",
+    "answer": "Dijkstra's algorithm",
+    "options": [
+      "Dijkstra's algorithm",
+      "Bubble sort",
+      "Binary search",
+      "K-means"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "Dijkstra's algorithm finds shortest paths when edge weights are non-negative.",
+    "source": "default"
+  },
+  {
+    "id": 32,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "answer": "O(log n)",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "Binary search halves the search space at each step.",
+    "source": "default"
+  },
+  {
+    "id": 33,
+    "category": "Computer Science",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "What does OOP stand for?",
+    "answer": "Object-Oriented Programming",
+    "options": [
+      "Object-Oriented Programming",
+      "Open Object Process",
+      "Ordered Operation Program",
+      "Object Output Protocol"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "OOP stands for Object-Oriented Programming.",
+    "source": "default"
+  },
+  {
+    "id": 34,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which language is primarily used to style web pages?",
+    "answer": "CSS",
+    "options": [
+      "HTML",
+      "CSS",
+      "Python",
+      "SQL"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "CSS controls presentation and styling of web pages.",
+    "source": "default"
+  },
+  {
+    "id": 35,
+    "category": "Computer Science",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which SQL command is used to retrieve data?",
+    "answer": "SELECT",
+    "options": [
+      "INSERT",
+      "UPDATE",
+      "SELECT",
+      "DELETE"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "SELECT retrieves rows from a database.",
+    "source": "default"
+  },
+  {
+    "id": 36,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "multiple_choice",
+    "question": "Which Java keyword creates a new object?",
+    "answer": "new",
+    "options": [
+      "create",
+      "new",
+      "object",
+      "make"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The new keyword creates an object in Java.",
+    "source": "default"
+  },
+  {
+    "id": 37,
+    "category": "Programming",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which HTTP status code means 'Not Found'?",
+    "answer": "404",
+    "options": [
+      "200",
+      "301",
+      "404",
+      "500"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "HTTP 404 means the requested resource was not found.",
+    "source": "default"
+  },
+  {
+    "id": 38,
+    "category": "Business",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "What does KPI stand for?",
+    "answer": "Key Performance Indicator",
+    "options": [
+      "Key Performance Indicator",
+      "Known Process Input",
+      "Key Project Instruction",
+      "Knowledge Performance Index"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A KPI measures progress toward an important objective.",
+    "source": "default"
+  },
+  {
+    "id": 39,
+    "category": "Communication",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which is usually most important in active listening?",
+    "answer": "Understanding the speaker",
+    "options": [
+      "Interrupting",
+      "Understanding the speaker",
+      "Changing the topic",
+      "Speaking louder"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Active listening focuses on understanding the speaker.",
+    "source": "default"
+  },
+  {
+    "id": 40,
+    "category": "Programming",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which Git command downloads changes from a remote repository without merging them?",
+    "answer": "git fetch",
+    "options": [
+      "git push",
+      "git fetch",
+      "git commit",
+      "git init"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "git fetch downloads remote changes without merging them.",
+    "source": "default"
+  },
+  {
+    "id": 41,
+    "category": "Programming",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which Git command uploads local commits to a remote repository?",
+    "answer": "git push",
+    "options": [
+      "git pull",
+      "git push",
+      "git clone",
+      "git status"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "git push sends local commits to a remote repository.",
+    "source": "default"
+  },
+  {
+    "id": 42,
+    "category": "Business",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "What does ROI stand for?",
+    "answer": "Return on Investment",
+    "options": [
+      "Rate of Income",
+      "Return on Investment",
+      "Revenue of Industry",
+      "Risk of Investment"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "ROI measures return relative to the investment made.",
+    "source": "default"
+  },
+  {
+    "id": 43,
+    "category": "Technical",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "What does API stand for?",
+    "answer": "Application Programming Interface",
+    "options": [
+      "Application Programming Interface",
+      "Application Process Internet",
+      "Advanced Program Integration",
+      "Automated Programming Input"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "An API defines how software components communicate.",
+    "source": "default"
+  },
+  {
+    "id": 44,
+    "category": "Programming",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which practice helps prevent SQL injection?",
+    "answer": "Parameterized queries",
+    "options": [
+      "Hard-coded passwords",
+      "Parameterized queries",
+      "More comments",
+      "Longer variable names"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "Parameterized queries separate SQL code from user-provided values.",
+    "source": "default"
+  },
+  {
+    "id": 45,
+    "category": "Communication",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "What is a concise professional introduction usually called?",
+    "answer": "Elevator pitch",
+    "options": [
+      "Debug report",
+      "Elevator pitch",
+      "Source map",
+      "Sprint log"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "An elevator pitch is a short professional introduction or value statement.",
+    "source": "default"
+  },
+  {
+    "id": 46,
+    "category": "Business",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "What does SaaS stand for?",
+    "answer": "Software as a Service",
+    "options": [
+      "Software as a Service",
+      "System as a Solution",
+      "Service and Software",
+      "Software Application System"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "SaaS delivers software through a service model, commonly over the internet.",
+    "source": "default"
+  },
+  {
+    "id": 47,
+    "category": "Technical",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which HTTP method is commonly used to create a new resource in a REST API?",
+    "answer": "POST",
+    "options": [
+      "GET",
+      "POST",
+      "DELETE",
+      "HEAD"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "POST is commonly used to submit data and create a resource.",
+    "source": "default"
+  },
+  {
+    "id": 48,
+    "category": "Programming",
+    "ageGroup": "Professional",
+    "questionType": "multiple_choice",
+    "question": "Which data format is commonly used for exchanging API data?",
+    "answer": "JSON",
+    "options": [
+      "JPEG",
+      "JSON",
+      "MP3",
+      "PNG"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "JSON is widely used for API data exchange.",
+    "source": "default"
+  },
+  {
+    "id": 49,
+    "category": "General Knowledge",
+    "ageGroup": "All",
+    "questionType": "true_false",
+    "question": "The Earth revolves around the Sun.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Earth orbits the Sun.",
+    "source": "default"
+  },
+  {
+    "id": 50,
+    "category": "General Knowledge",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "How many continents are commonly recognized?",
+    "answer": "7",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The commonly taught model recognizes seven continents.",
+    "source": "default"
+  },
+  {
+    "id": 51,
+    "category": "General Knowledge",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which is the largest mammal?",
+    "answer": "Blue whale",
+    "options": [
+      "Elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The blue whale is the largest known animal.",
+    "source": "default"
+  },
+  {
+    "id": 52,
+    "category": "Science",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "What is H2O commonly known as?",
+    "answer": "Water",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Water",
+      "Salt"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "H2O is the chemical formula for water.",
+    "source": "default"
+  },
+  {
+    "id": 53,
+    "category": "Science",
+    "ageGroup": "All",
+    "questionType": "true_false",
+    "question": "Plants use photosynthesis to make food.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Plants use light energy to make sugars through photosynthesis.",
+    "source": "default"
+  },
+  {
+    "id": 54,
+    "category": "Science",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which force pulls objects toward Earth?",
+    "answer": "Gravity",
+    "options": [
+      "Friction",
+      "Gravity",
+      "Magnetism",
+      "Electricity"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Gravity attracts objects toward Earth.",
+    "source": "default"
+  },
+  {
+    "id": 55,
+    "category": "Geography",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which country is famous for the pyramids of Giza?",
+    "answer": "Egypt",
+    "options": [
+      "India",
+      "Egypt",
+      "Brazil",
+      "Greece"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The pyramids of Giza are in Egypt.",
+    "source": "default"
+  },
+  {
+    "id": 56,
+    "category": "Geography",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which is the longest river in South America?",
+    "answer": "Amazon River",
+    "options": [
+      "Nile",
+      "Amazon River",
+      "Yangtze",
+      "Danube"
+    ],
+    "imageUrl": "",
+    "difficulty": "medium",
+    "explanation": "The Amazon is the major river system of South America.",
+    "source": "default"
+  },
+  {
+    "id": 57,
+    "category": "History",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which ancient civilization built Machu Picchu?",
+    "answer": "Inca",
+    "options": [
+      "Roman",
+      "Inca",
+      "Egyptian",
+      "Greek"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Machu Picchu was built by the Inca civilization.",
+    "source": "default"
+  },
+  {
+    "id": 58,
+    "category": "Mathematics",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "What is 15% of 200?",
+    "answer": "30",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "15% of 200 is 30.",
+    "source": "default"
+  },
+  {
+    "id": 59,
+    "category": "Mathematics",
+    "ageGroup": "All",
+    "questionType": "true_false",
+    "question": "A prime number has exactly two positive factors.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A prime number has exactly two positive divisors: 1 and itself.",
+    "source": "default"
+  },
+  {
+    "id": 60,
+    "category": "English",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which word is a synonym for 'rapid'?",
+    "answer": "Fast",
+    "options": [
+      "Slow",
+      "Fast",
+      "Late",
+      "Weak"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Rapid means fast or quick.",
+    "source": "default"
+  },
+  {
+    "id": 61,
+    "category": "English",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which word is a noun?",
+    "answer": "Book",
+    "options": [
+      "Run",
+      "Beautiful",
+      "Book",
+      "Quickly"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Book is a noun because it names a thing.",
+    "source": "default"
+  },
+  {
+    "id": 62,
+    "category": "Programming",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which language is known for using indentation to define code blocks?",
+    "answer": "Python",
+    "options": [
+      "Python",
+      "SQL",
+      "HTML",
+      "CSS"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Python uses indentation as part of its syntax.",
+    "source": "default"
+  },
+  {
+    "id": 63,
+    "category": "Programming",
+    "ageGroup": "All",
+    "questionType": "true_false",
+    "question": "An array can store multiple values.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Arrays are designed to hold multiple values in a collection.",
+    "source": "default"
+  },
+  {
+    "id": 64,
+    "category": "Programming",
+    "ageGroup": "All",
+    "questionType": "multiple_choice",
+    "question": "Which ML algorithm is commonly used for clustering?",
+    "answer": "K-Means",
+    "options": [
+      "Linear Regression",
+      "K-Means",
+      "Logistic Regression",
+      "Naive Bayes"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "K-Means groups data points into clusters.",
+    "source": "default"
+  },
+  {
+    "id": 65,
+    "category": "Animals",
+    "ageGroup": "Toddler",
+    "questionType": "image_guess",
+    "question": "What animal is shown in the picture?",
+    "answer": "Elephant",
+    "options": [
+      "Dog",
+      "Elephant",
+      "Cat",
+      "Horse"
+    ],
+    "imageUrl": "assets/images/elephant.jpg",
+    "difficulty": "easy",
+    "explanation": "An elephant is a large land mammal.",
+    "source": "default"
+  },
+  {
+    "id": 66,
+    "category": "Fruits",
+    "ageGroup": "Toddler",
+    "questionType": "image_guess",
+    "question": "Which fruit is shown in the picture?",
+    "answer": "Apple",
+    "options": [
+      "Apple",
+      "Banana",
+      "Orange",
+      "Grape"
+    ],
+    "imageUrl": "assets/images/apple.jpg",
+    "difficulty": "easy",
+    "explanation": "An apple is a common fruit.",
+    "source": "default"
+  },
+  {
+    "id": 67,
+    "category": "Animals",
+    "ageGroup": "School Aged",
+    "questionType": "image_guess",
+    "question": "Which animal is shown in the picture?",
+    "answer": "Lion",
+    "options": [
+      "Tiger",
+      "Lion",
+      "Bear",
+      "Wolf"
+    ],
+    "imageUrl": "assets/images/lion.jpg",
+    "difficulty": "easy",
+    "explanation": "The lion is a large cat species.",
+    "source": "default"
+  },
+  {
+    "id": 68,
+    "category": "Geography",
+    "ageGroup": "School Aged",
+    "questionType": "image_guess",
+    "question": "Which landmark is shown in the picture?",
+    "answer": "Taj Mahal",
+    "options": [
+      "Eiffel Tower",
+      "Taj Mahal",
+      "Colosseum",
+      "Big Ben"
+    ],
+    "imageUrl": "assets/images/taj_mahal.jpg",
+    "difficulty": "medium",
+    "explanation": "The Taj Mahal is a famous monument in Agra, India.",
+    "source": "default"
+  },
+  {
+    "id": 69,
+    "category": "Science",
+    "ageGroup": "All",
+    "questionType": "true_false",
+    "question": "The Sun is a star.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "The Sun is a star at the center of our solar system.",
+    "source": "default"
+  },
+  {
+    "id": 70,
+    "category": "Programming",
+    "ageGroup": "College",
+    "questionType": "true_false",
+    "question": "HTML is a programming language.",
+    "answer": "False",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "HTML is a markup language, not a general-purpose programming language.",
+    "source": "default"
+  },
+  {
+    "id": 71,
+    "category": "General Knowledge",
+    "ageGroup": "School Aged",
+    "questionType": "true_false",
+    "question": "There are 24 hours in a day.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "A standard day has 24 hours.",
+    "source": "default"
+  },
+  {
+    "id": 72,
+    "category": "Geography",
+    "ageGroup": "School Aged",
+    "questionType": "true_false",
+    "question": "Australia is both a country and a continent.",
+    "answer": "True",
+    "options": [
+      "True",
+      "False"
+    ],
+    "imageUrl": "",
+    "difficulty": "easy",
+    "explanation": "Australia is commonly described as both a country and a continent.",
+    "source": "default"
+  }
+]
